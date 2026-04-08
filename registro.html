@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuevo Usuario | EduLibrary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styele.css">
+</head>
+<body class="main-bg">
+    <div class="glass-card login-box">
+        <div class="back-link"><a href="index.html">← Volver</a></div>
+        <h1>Crear Cuenta</h1>
+        <p>Regístrate para solicitar tus libros</p>
+
+        <form action="procesar_registro.php" method="POST">
+            <div class="input-group">
+                <label>Nombre Completo</label>
+                <input type="text" name="nombre" placeholder="Tu nombre" required>
+            </div>
+            <div class="input-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="correo" placeholder="usuario@correo.com" required>
+            </div>
+            <div class="input-group">
+                <label>Contraseña</label>
+                <input type="password" name="password" placeholder="Crea una clave" required>
+            </div>
+            <button type="submit" class="btn-principal">Registrarme Ahora</button>
+        </form>
+    </div>
+</body>
+</html>

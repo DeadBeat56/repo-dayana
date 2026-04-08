@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ingresar | EduLibrary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styele.css">
+</head>
+<body class="main-bg">
+    <div class="glass-card login-box">
+        <div class="back-link"><a href="index.html">← Volver</a></div>
+        <h1>Bienvenido</h1>
+        <p>Ingresa tus credenciales para entrar</p>
+
+        <form action="validar_login.php" method="POST">
+            <div class="input-group">
+                <label>Correo Electrónico</label>
+                <input type="email" name="correo" placeholder="Correo" required>
+            </div>
+            <div class="input-group">
+                <label>Contraseña</label>
+                <input type="password" name="password" placeholder="Contraseña" required>
+            </div>
+            <button type="submit" class="btn-principal">Entrar al Sistema</button>
+        </form>
+    </div>
+    
+</body>
+</html>
